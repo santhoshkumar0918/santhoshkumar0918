@@ -1,100 +1,192 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Santhosh Kumar K — Systems, AI and Web3 Builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 292" width="880" height="292" role="img" aria-label="Santhosh Kumar K — Building intelligent products, privacy-preserving systems, and scalable backend architectures">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f0c09" />
-      <stop offset="55%" stop-color="#19130e" />
-      <stop offset="100%" stop-color="#100d0a" />
-    </linearGradient>
-    <radialGradient id="summitGlow" cx="82%" cy="28%" r="42%">
-      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.28" />
-      <stop offset="55%" stop-color="#8c4a32" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#0f0c09" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#2a2118" />
-      <stop offset="100%" stop-color="#14100c" />
-    </linearGradient>
-    <linearGradient id="mtnNear" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#221a12" />
-      <stop offset="100%" stop-color="#0e0b08" />
-    </linearGradient>
-    <clipPath id="clipCard">
-      <rect width="1200" height="340" rx="18" />
+    <clipPath id="heroClip">
+      <rect width="880" height="292" rx="12" />
     </clipPath>
+    <clipPath id="matrixClip">
+      <rect x="582" y="94" width="252" height="96" rx="4" />
+    </clipPath>
+    <radialGradient id="ambientGlow" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#ff4d29" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#0b0d10" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f4f4f5" stop-opacity="0" />
+      <stop offset="50%" stop-color="#f4f4f5" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#f4f4f5" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f4f4f5" stroke-opacity="0.025" stroke-width="1" />
+    </pattern>
     <style>
-      .drift-a { animation: driftA 18s ease-in-out infinite alternate; }
-      .drift-b { animation: driftB 24s ease-in-out infinite alternate; }
-      .pulse-ring { animation: ring 3.2s ease-out infinite; transform-origin: 992px 98px; }
-      .star-1 { animation: twinkle 3.6s ease-in-out infinite; }
-      .star-2 { animation: twinkle 4.8s ease-in-out 1.2s infinite; }
-      @keyframes driftA { from { transform: translateX(0); } to { transform: translateX(22px); } }
-      @keyframes driftB { from { transform: translateX(0); } to { transform: translateX(-18px); } }
-      @keyframes ring {
-        0%   { opacity: 0.75; transform: scale(0.8); }
-        100% { opacity: 0; transform: scale(2.8); }
+      @keyframes waveCell {
+        0%, 100% { opacity: 0.42; transform: scale(0.96); }
+        45% { opacity: 1; transform: scale(1); }
       }
-      @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+      @keyframes scanPass {
+        0% { transform: translateX(-40px); }
+        100% { transform: translateX(280px); }
+      }
+      @keyframes curBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes mintGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .matrixScan { animation: scanPass 3.6s linear infinite; }
+      .cur { animation: curBlink 1.05s infinite; }
+      .mintPulse { animation: mintGlow 2.2s ease-in-out infinite; }
+      .c { transform-box: fill-box; transform-origin: center; }
     </style>
   </defs>
 
-  <g clip-path="url(#clipCard)">
-    <rect width="1200" height="340" fill="url(#sky)" />
-    <rect width="1200" height="340" fill="url(#summitGlow)" />
+  <g clip-path="url(#heroClip)">
+    <rect width="880" height="292" fill="#0b0d10" />
+    <rect width="880" height="292" fill="url(#microGrid)" />
+    <rect width="880" height="292" fill="url(#ambientGlow)" />
+    <rect x="1" y="1" width="878" height="290" rx="11" fill="none" stroke="#343847" stroke-width="1.3" />
 
-    <!-- Subtle starfield on right alpine sky -->
-    <g fill="#ffeaa7">
-      <circle class="star-1" cx="780" cy="48" r="1.4" />
-      <circle class="star-2" cx="848" cy="72" r="1.1" />
-      <circle class="star-1" cx="912" cy="42" r="1.5" />
-      <circle class="star-2" cx="1076" cy="54" r="1.3" />
-      <circle class="star-1" cx="1138" cy="88" r="1.1" />
-      <circle class="star-2" cx="722" cy="82" r="1.0" />
+    <!-- Window Spec Chrome -->
+    <rect x="1" y="1" width="878" height="36" fill="#111318" />
+    <line x1="1" y1="37" x2="879" y2="37" stroke="#232630" />
+    <circle cx="24" cy="19" r="4.5" fill="#ff4d29" />
+    <circle cx="40" cy="19" r="4.5" fill="#343847" />
+    <circle cx="56" cy="19" r="4.5" fill="#343847" />
+    <text x="76" y="23" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">~/santhosh — profile.spec</text>
+
+    <rect x="716" y="9" width="136" height="20" rx="5" fill="#0b0d10" stroke="#232630" />
+    <circle class="mintPulse" cx="730" cy="19" r="3" fill="#34d399" />
+    <text x="741" y="22.5" fill="#c8cbd6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">OPEN TO BUILD</text>
+
+    <!-- Vertical Structural Anchor -->
+    <rect x="30" y="56" width="3.5" height="122" rx="1.5" fill="#ff4d29" />
+
+    <!-- Identity Block -->
+    <text x="48" y="72" fill="#ff4d29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">$ whoami</text>
+    <text x="46" y="118" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="40" font-weight="800" letter-spacing="-1">Santhosh Kumar K</text>
+    <rect class="cur" x="404" y="88" width="10" height="32" rx="2" fill="#ff4d29" />
+
+    <text x="48" y="152" fill="#c8cbd6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5">Building intelligent products, privacy-preserving</text>
+    <text x="48" y="174" fill="#c8cbd6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5">systems, and scalable backend architectures.</text>
+
+    <!-- Editorial 2-Column Recognition Strip -->
+    <line x1="30" y1="196" x2="546" y2="196" stroke="#232630" />
+
+    <text x="30" y="218" fill="#ff4d29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">02ND PLACE</text>
+    <text x="30" y="238" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">Walrus Haulout Privacy '25</text>
+
+    <line x1="252" y1="206" x2="252" y2="242" stroke="#343847" />
+
+    <text x="270" y="218" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">COMMUNITY &amp; ORG</text>
+    <text x="270" y="238" fill="#c8cbd6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500">Hacker House Goa (Org)</text>
+
+    <!-- Hardware Commit Matrix Instrument -->
+    <rect x="566" y="54" width="286" height="190" rx="10" fill="#111318" stroke="#343847" stroke-width="1.2" />
+    <path d="M 574 62 h 6 M 577 59 v 6" stroke="#7c8191" stroke-opacity="0.55" stroke-width="1" />
+    <path d="M 838 62 h 6 M 841 59 v 6" stroke="#7c8191" stroke-opacity="0.55" stroke-width="1" />
+
+    <text x="586" y="75" fill="#c8cbd6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">CADENCE // MATRIX</text>
+    <circle class="mintPulse" cx="792" cy="71.5" r="3" fill="#34d399" />
+    <text x="801" y="75" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">LIVE</text>
+    <line x1="584" y1="86" x2="834" y2="86" stroke="#232630" />
+
+    <g clip-path="url(#matrixClip)">
+      <!-- Row 0 -->
+      <rect class="c" x="584" y="98" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.00s infinite;" />
+      <rect class="c" x="604" y="98" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.14s infinite;" />
+      <rect class="c" x="624" y="98" width="14" height="12" rx="2.5" fill="#161922" style="animation: waveCell 2.8s ease-in-out 0.28s infinite;" />
+      <rect class="c" x="644" y="98" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.42s infinite;" />
+      <circle cx="651" cy="104" r="1.5" fill="#f4f4f5" fill-opacity="0.85" style="animation: waveCell 2.8s ease-in-out 0.42s infinite;" />
+      <rect class="c" x="664" y="98" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.56s infinite;" />
+      <rect class="c" x="684" y="98" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.70s infinite;" />
+      <rect class="c" x="704" y="98" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.84s infinite;" />
+      <rect class="c" x="724" y="98" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.98s infinite;" />
+      <rect class="c" x="744" y="98" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 1.12s infinite;" />
+      <rect class="c" x="764" y="98" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.26s infinite;" />
+      <rect class="c" x="784" y="98" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.40s infinite;" />
+      <rect class="c" x="804" y="98" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.54s infinite;" />
+
+      <!-- Row 1 -->
+      <rect class="c" x="584" y="116" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.10s infinite;" />
+      <rect class="c" x="604" y="116" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.24s infinite;" />
+      <rect class="c" x="624" y="116" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.38s infinite;" />
+      <rect class="c" x="644" y="116" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.52s infinite;" />
+      <rect class="c" x="664" y="116" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.66s infinite;" />
+      <rect class="c" x="684" y="116" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.80s infinite;" />
+      <rect class="c" x="704" y="116" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.94s infinite;" />
+      <rect class="c" x="724" y="116" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.08s infinite;" />
+      <rect class="c" x="744" y="116" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.22s infinite;" />
+      <circle cx="751" cy="122" r="1.5" fill="#f4f4f5" fill-opacity="0.85" style="animation: waveCell 2.8s ease-in-out 1.22s infinite;" />
+      <rect class="c" x="764" y="116" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 1.36s infinite;" />
+      <rect class="c" x="784" y="116" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.50s infinite;" />
+      <rect class="c" x="804" y="116" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.64s infinite;" />
+      <circle cx="811" cy="122" r="1.5" fill="#f4f4f5" fill-opacity="0.85" style="animation: waveCell 2.8s ease-in-out 1.64s infinite;" />
+
+      <!-- Row 2 -->
+      <rect class="c" x="584" y="134" width="14" height="12" rx="2.5" fill="#161922" style="animation: waveCell 2.8s ease-in-out 0.20s infinite;" />
+      <rect class="c" x="604" y="134" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.34s infinite;" />
+      <rect class="c" x="624" y="134" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.48s infinite;" />
+      <rect class="c" x="644" y="134" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.62s infinite;" />
+      <rect class="c" x="664" y="134" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.76s infinite;" />
+      <rect class="c" x="684" y="134" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.90s infinite;" />
+      <rect class="c" x="704" y="134" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.04s infinite;" />
+      <rect class="c" x="724" y="134" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.18s infinite;" />
+      <rect class="c" x="744" y="134" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.32s infinite;" />
+      <rect class="c" x="764" y="134" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.46s infinite;" />
+      <rect class="c" x="784" y="134" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 1.60s infinite;" />
+      <rect class="c" x="804" y="134" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.74s infinite;" />
+
+      <!-- Row 3 -->
+      <rect class="c" x="584" y="152" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.30s infinite;" />
+      <rect class="c" x="604" y="152" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.44s infinite;" />
+      <rect class="c" x="624" y="152" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.58s infinite;" />
+      <rect class="c" x="644" y="152" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.72s infinite;" />
+      <circle cx="651" cy="158" r="1.5" fill="#f4f4f5" fill-opacity="0.85" style="animation: waveCell 2.8s ease-in-out 0.72s infinite;" />
+      <rect class="c" x="664" y="152" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.86s infinite;" />
+      <rect class="c" x="684" y="152" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.00s infinite;" />
+      <rect class="c" x="704" y="152" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.14s infinite;" />
+      <rect class="c" x="724" y="152" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.28s infinite;" />
+      <rect class="c" x="744" y="152" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 1.42s infinite;" />
+      <rect class="c" x="764" y="152" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.56s infinite;" />
+      <rect class="c" x="784" y="152" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.70s infinite;" />
+      <rect class="c" x="804" y="152" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 1.84s infinite;" />
+
+      <!-- Row 4 -->
+      <rect class="c" x="584" y="170" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.40s infinite;" />
+      <rect class="c" x="604" y="170" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.54s infinite;" />
+      <rect class="c" x="624" y="170" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 0.68s infinite;" />
+      <rect class="c" x="644" y="170" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 0.82s infinite;" />
+      <rect class="c" x="664" y="170" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 0.96s infinite;" />
+      <rect class="c" x="684" y="170" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 1.10s infinite;" />
+      <rect class="c" x="704" y="170" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.24s infinite;" />
+      <rect class="c" x="724" y="170" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.38s infinite;" />
+      <rect class="c" x="744" y="170" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.52s infinite;" />
+      <circle cx="751" cy="176" r="1.5" fill="#f4f4f5" fill-opacity="0.85" style="animation: waveCell 2.8s ease-in-out 1.52s infinite;" />
+      <rect class="c" x="764" y="170" width="14" height="12" rx="2.5" fill="#471a12" style="animation: waveCell 2.8s ease-in-out 1.66s infinite;" />
+      <rect class="c" x="784" y="170" width="14" height="12" rx="2.5" fill="#b8361c" style="animation: waveCell 2.8s ease-in-out 1.80s infinite;" />
+      <rect class="c" x="804" y="170" width="14" height="12" rx="2.5" fill="#ff4d29" style="animation: waveCell 2.8s ease-in-out 1.94s infinite;" />
+      <circle cx="811" cy="176" r="1.5" fill="#f4f4f5" fill-opacity="0.85" style="animation: waveCell 2.8s ease-in-out 1.94s infinite;" />
+
+      <!-- Travelling Scan Beam -->
+      <rect class="matrixScan" x="580" y="94" width="28" height="96" fill="url(#scanGrad)" />
     </g>
 
-    <!-- Layered Alpine Mountain Silhouettes -->
-    <path d="M 490 340 L 665 182 L 775 232 L 992 98 L 1125 196 L 1220 148 L 1220 340 Z" fill="url(#mtnFar)" opacity="0.82" />
-    <path d="M 600 340 L 795 215 L 905 256 L 1068 158 L 1220 245 L 1220 340 Z" fill="url(#mtnNear)" opacity="0.92" />
+    <line x1="584" y1="196" x2="834" y2="196" stroke="#232630" />
+    <text x="584" y="215" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">SHIPPING DAILY</text>
+    <text x="584" y="230" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">RUST · ZK · AI · WEB3</text>
 
-    <!-- Subtle Animated Topographic Contours -->
-    <g fill="none" stroke="#d4af37" stroke-linecap="round">
-      <path class="drift-a" d="M -30 296 Q 210 238 450 268 T 870 198 T 1240 220" stroke-opacity="0.14" stroke-width="1.2" />
-      <path class="drift-b" d="M -30 318 Q 250 264 510 292 T 920 228 T 1240 248" stroke-opacity="0.09" stroke-width="1.1" />
+    <g transform="translate(772, 217)">
+      <rect x="0" y="0" width="9" height="9" rx="2" fill="#161922" />
+      <rect x="13" y="0" width="9" height="9" rx="2" fill="#471a12" />
+      <rect x="26" y="0" width="9" height="9" rx="2" fill="#b8361c" />
+      <rect x="39" y="0" width="9" height="9" rx="2" fill="#ff4d29" />
     </g>
 
-    <!-- Glowing Summit Beacon at Peak (992, 98) -->
-    <circle class="pulse-ring" cx="992" cy="98" r="12" fill="none" stroke="#ffd97d" stroke-width="1.5" />
-    <circle cx="992" cy="98" r="10" fill="#ffd97d" fill-opacity="0.18" />
-    <circle cx="992" cy="98" r="4" fill="#ffeaa7" />
-    <line x1="992" y1="98" x2="992" y2="62" stroke="#d4af37" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2 3" />
-    <text x="992" y="52" text-anchor="middle" fill="#ffeaa7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2">SUMMIT · 3,420M</text>
-
-    <!-- Outer & Inner Editorial Frame -->
-    <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#d4af37" stroke-opacity="0.28" stroke-width="1.5" />
-    <rect x="12" y="12" width="1176" height="316" rx="11" fill="none" stroke="#f6f1e7" stroke-opacity="0.07" stroke-width="1" />
-
-    <!-- Top-left Kicker -->
-    <circle cx="62" cy="58" r="3.5" fill="#7ef5a2" />
-    <text x="76" y="62" fill="#d4af37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="2.8">THE QUIET FRONTIER  ·  FULL-STACK · SYSTEMS · AI · WEB3</text>
-
-    <!-- Hero Name & Thesis -->
-    <text x="58" y="132" fill="#f6f1e7" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="600" letter-spacing="-0.8">Santhosh Kumar K</text>
-    <text x="60" y="172" fill="#d6c7b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17.5">Building intelligent products, privacy-preserving systems, and scalable backend architectures.</text>
-    <text x="60" y="198" fill="#9a8974" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5">B.Tech CSE (AI &amp; ML · 8.12 CGPA) at SRM  ·  Ex-Full Stack Intern at Interainai</text>
-
-    <!-- Embedded Brass/Obsidian Proof Pills -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">
-      <rect x="60" y="236" width="212" height="30" rx="15" fill="#231a11" stroke="#d4af37" stroke-opacity="0.55" />
-      <text x="166" y="255" text-anchor="middle" fill="#ffeaa7">SUI FOUNDATION GRANT</text>
-
-      <rect x="284" y="236" width="232" height="30" rx="15" fill="#231a11" stroke="#d4af37" stroke-opacity="0.4" />
-      <text x="400" y="255" text-anchor="middle" fill="#f6f1e7">2ND · PRIVACY TRACK 2025</text>
-
-      <rect x="528" y="236" width="204" height="30" rx="15" fill="#1d1610" stroke="#f6f1e7" stroke-opacity="0.18" />
-      <text x="630" y="255" text-anchor="middle" fill="#c9b79c">HACKER HOUSE GOA ORG</text>
-    </g>
-
-    <!-- Bottom-left & Bottom-right Coordinates -->
-    <text x="60" y="302" fill="#7c6d5c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.8">RUST · TYPESCRIPT · SOLIDITY · CAIRO · NEXT.JS · AXUM · FOUNDRY</text>
-    <text x="1142" y="302" text-anchor="end" fill="#7c6d5c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.8">OPEN TO FOUNDING &amp; PROTOCOL ROLES</text>
+    <!-- Bottom Calibration Hairline -->
+    <line x1="30" y1="260" x2="852" y2="260" stroke="#232630" />
+    <text x="30" y="278" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">SYSTEMS  ·  CRYPTOGRAPHY  ·  FULL-STACK PRODUCT</text>
+    <text x="852" y="278" text-anchor="end" fill="#c8cbd6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1">10+ HACKATHONS  ·  ETHGLOBAL  ·  STARKNET</text>
   </g>
 </svg>

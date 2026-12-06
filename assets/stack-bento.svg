@@ -1,62 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 306" width="1200" height="306" role="img" aria-label="Technical Stack and Field Signal Bento Grid">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-label="Technical Capabilities and Field Signal">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#17120d" />
-      <stop offset="100%" stop-color="#110d0a" />
+    <clipPath id="bpClip">
+      <rect width="880" height="340" rx="12" />
+    </clipPath>
+    <linearGradient id="lineSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4d29" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ff4d29" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ff4d29" stop-opacity="0" />
     </linearGradient>
     <style>
-      .scan { animation: scanMove 6s linear infinite; }
-      @keyframes scanMove { 0% { opacity: 0.15; } 50% { opacity: 0.55; } 100% { opacity: 0.15; } }
+      @keyframes botBeam {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(920px); }
+      }
+      @keyframes flowDown {
+        0% { stroke-dashoffset: 36; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .beamLine { animation: botBeam 4.5s ease-in-out infinite; }
+      .pipePulse { stroke-dasharray: 6 12; animation: flowDown 1.6s linear infinite; }
     </style>
   </defs>
 
-  <!-- Card 1: Languages & Systems -->
-  <g>
-    <rect x="2" y="2" width="382" height="224" rx="14" fill="url(#cardBg)" stroke="#d4af37" stroke-opacity="0.24" stroke-width="1.2" />
-    <text x="26" y="36" fill="#d4af37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2">01 · LANGUAGES &amp; BACKEND</text>
-    <line class="scan" x1="26" y1="48" x2="358" y2="48" stroke="#d4af37" stroke-opacity="0.25" stroke-width="1" />
+  <g clip-path="url(#bpClip)">
+    <!-- LEFT COLUMN: 01 SYSTEMS & BACKEND -->
+    <rect x="1" y="1" width="524" height="132" rx="11" fill="#111318" stroke="#343847" stroke-width="1.2" />
+    <rect x="1" y="16" width="3.5" height="102" rx="1.5" fill="#ff4d29" />
+    <text x="22" y="29" fill="#ff4d29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">01 // SYSTEMS &amp; BACKEND</text>
+    <text x="504" y="29" text-anchor="end" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">CORE RUNTIME</text>
 
-    <text x="26" y="78" fill="#9a8974" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5">CORE LANGUAGES</text>
-    <text x="26" y="102" fill="#f6f1e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500">TypeScript · JavaScript · Rust</text>
-    <text x="26" y="124" fill="#f6f1e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500">Solidity · Cairo</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">
+      <rect x="22" y="42" width="78" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="34" cy="57" r="2.4" fill="#ff4d29" />
+      <text x="66" y="61.5" text-anchor="middle" fill="#f4f4f5">Rust</text>
 
-    <text x="26" y="158" fill="#9a8974" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5">SYSTEMS &amp; DATA</text>
-    <text x="26" y="182" fill="#d6c7b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Node.js · Express.js · axum · Razorpay API</text>
-    <text x="26" y="204" fill="#d6c7b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">PostgreSQL · MongoDB · Redis</text>
+      <rect x="108" y="42" width="108" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="120" cy="57" r="2.4" fill="#ff4d29" />
+      <text x="167" y="61.5" text-anchor="middle" fill="#f4f4f5">TypeScript</text>
+
+      <rect x="224" y="42" width="74" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="236" cy="57" r="2.4" fill="#ff4d29" />
+      <text x="266" y="61.5" text-anchor="middle" fill="#f4f4f5">axum</text>
+
+      <rect x="306" y="42" width="86" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="318" cy="57" r="2.4" fill="#ff4d29" />
+      <text x="354" y="61.5" text-anchor="middle" fill="#f4f4f5">Node.js</text>
+
+      <rect x="400" y="42" width="104" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="412" cy="57" r="2.4" fill="#ff4d29" />
+      <text x="457" y="61.5" text-anchor="middle" fill="#f4f4f5">PostgreSQL</text>
+    </g>
+
+    <line x1="22" y1="86" x2="504" y2="86" stroke="#232630" />
+    <text x="22" y="111" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">STACK</text>
+    <text x="84" y="111" fill="#c8cbd6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="500">JavaScript  ·  Express.js  ·  Redis  ·  MongoDB  ·  Razorpay API</text>
+
+    <!-- LEFT COLUMN: 02 PRIVACY & PROTOCOL -->
+    <rect x="1" y="145" width="524" height="132" rx="11" fill="#111318" stroke="#343847" stroke-width="1.2" />
+    <rect x="1" y="160" width="3.5" height="102" rx="1.5" fill="#ff4d29" />
+    <text x="22" y="173" fill="#ff4d29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">02 // PRIVACY &amp; PROTOCOL</text>
+    <text x="504" y="173" text-anchor="end" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">ZK · CONTRACTS</text>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">
+      <rect x="22" y="186" width="88" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="34" cy="201" r="2.4" fill="#ff4d29" />
+      <text x="71" y="205.5" text-anchor="middle" fill="#f4f4f5">Solidity</text>
+
+      <rect x="118" y="186" width="92" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="130" cy="201" r="2.4" fill="#ff4d29" />
+      <text x="169" y="205.5" text-anchor="middle" fill="#f4f4f5">Foundry</text>
+
+      <rect x="218" y="186" width="92" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="230" cy="201" r="2.4" fill="#ff4d29" />
+      <text x="269" y="205.5" text-anchor="middle" fill="#f4f4f5">zkLogin</text>
+
+      <rect x="318" y="186" width="72" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="330" cy="201" r="2.4" fill="#ff4d29" />
+      <text x="359" y="205.5" text-anchor="middle" fill="#f4f4f5">Cairo</text>
+
+      <rect x="398" y="186" width="106" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="410" cy="201" r="2.4" fill="#ff4d29" />
+      <text x="456" y="205.5" text-anchor="middle" fill="#f4f4f5">Passkeys</text>
+    </g>
+
+    <line x1="22" y1="230" x2="504" y2="230" stroke="#232630" />
+    <text x="22" y="255" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">INFRA</text>
+    <text x="84" y="255" fill="#c8cbd6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="500">Hardhat  ·  Ethers.js  ·  Enoki  ·  EVM  ·  ink!  ·  x402</text>
+
+    <!-- RIGHT COLUMN: 03 PRODUCT & INFRA -->
+    <rect x="537" y="1" width="342" height="276" rx="11" fill="#111318" stroke="#343847" stroke-width="1.2" />
+    <text x="557" y="29" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">03 // PRODUCT &amp; INFRA</text>
+    <circle cx="848" cy="25" r="3" fill="#34d399" />
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">
+      <rect x="557" y="42" width="88" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="569" cy="57" r="2.4" fill="#ff4d29" />
+      <text x="606" y="61.5" text-anchor="middle" fill="#f4f4f5">Next.js</text>
+
+      <rect x="653" y="42" width="82" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="665" cy="57" r="2.4" fill="#ff4d29" />
+      <text x="699" y="61.5" text-anchor="middle" fill="#f4f4f5">React</text>
+
+      <rect x="743" y="42" width="116" height="30" rx="6" fill="#1d100e" stroke="#ff4d29" stroke-opacity="0.82" />
+      <circle cx="755" cy="57" r="2.4" fill="#ff4d29" />
+      <text x="806" y="61.5" text-anchor="middle" fill="#f4f4f5">Tailwind CSS</text>
+    </g>
+
+    <text x="557" y="96" fill="#c8cbd6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Flutter  ·  3D WebGL  ·  Docker</text>
+    <text x="557" y="118" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Supabase  ·  Firebase  ·  PyPI  ·  Git  ·  Postman</text>
+
+    <line x1="557" y1="138" x2="859" y2="138" stroke="#232630" />
+    <text x="557" y="160" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.3">END-TO-END ARCHITECTURE</text>
+
+    <line x1="572" y1="184" x2="572" y2="250" stroke="#343847" stroke-width="1.5" />
+    <line class="pipePulse" x1="572" y1="184" x2="572" y2="250" stroke="#ff4d29" stroke-width="2" />
+
+    <circle cx="572" cy="184" r="4" fill="#ff4d29" />
+    <text x="588" y="188" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">PROTOCOL</text>
+    <text x="858" y="188" text-anchor="end" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Contracts · ZK Proof</text>
+
+    <circle cx="572" cy="217" r="4" fill="#b8361c" />
+    <text x="588" y="221" fill="#c8cbd6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">SYSTEMS</text>
+    <text x="858" y="221" text-anchor="end" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Rust · APIs · Data</text>
+
+    <circle cx="572" cy="250" r="4" fill="#34d399" />
+    <text x="588" y="254" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">INTERFACE</text>
+    <text x="858" y="254" text-anchor="end" fill="#7c8191" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Web · Mobile · AI UX</text>
+
+    <!-- BOTTOM FULL-WIDTH FIELD SIGNAL -->
+    <rect x="1" y="289" width="878" height="50" rx="11" fill="#0b0d10" stroke="#343847" stroke-width="1.2" />
+    <rect class="beamLine" x="0" y="289" width="180" height="1.6" fill="url(#lineSweep)" />
+    <circle cx="24" cy="314" r="3.5" fill="#34d399" />
+    <text x="38" y="318" fill="#ff4d29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">FIELD SIGNAL</text>
+    <text x="150" y="318" fill="#c8cbd6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13">Walrus Haulout '25 (2nd)  ·  ETHGlobal  ·  Starknet Hacker House  ·  HackVerse 3.0  ·  10+ Hackathons</text>
   </g>
-
-  <!-- Card 2: Web3 & Cryptography -->
-  <g transform="translate(407, 0)">
-    <rect x="2" y="2" width="382" height="224" rx="14" fill="url(#cardBg)" stroke="#d4af37" stroke-opacity="0.32" stroke-width="1.2" />
-    <text x="26" y="36" fill="#d4af37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2">02 · WEB3 &amp; PRIVACY INFRA</text>
-    <line class="scan" x1="26" y1="48" x2="358" y2="48" stroke="#d4af37" stroke-opacity="0.32" stroke-width="1" />
-
-    <text x="26" y="78" fill="#9a8974" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5">PROTOCOLS &amp; TOOLING</text>
-    <text x="26" y="102" fill="#f6f1e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500">Foundry · Hardhat · Ethers.js</text>
-    <text x="26" y="124" fill="#f6f1e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500">EVM · ink! · x402</text>
-
-    <text x="26" y="158" fill="#9a8974" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5">IDENTITY &amp; AUTH</text>
-    <text x="26" y="182" fill="#ffeaa7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">zkLogin · Passkeys · Enoki</text>
-    <text x="26" y="204" fill="#9a8974" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Privacy-preserving verification &amp; trust layers</text>
-  </g>
-
-  <!-- Card 3: Interfaces & DevOps -->
-  <g transform="translate(814, 0)">
-    <rect x="2" y="2" width="382" height="224" rx="14" fill="url(#cardBg)" stroke="#d4af37" stroke-opacity="0.24" stroke-width="1.2" />
-    <text x="26" y="36" fill="#d4af37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2">03 · PRODUCT, UI &amp; INFRA</text>
-    <line class="scan" x1="26" y1="48" x2="358" y2="48" stroke="#d4af37" stroke-opacity="0.25" stroke-width="1" />
-
-    <text x="26" y="78" fill="#9a8974" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5">FRONTEND &amp; MOBILE</text>
-    <text x="26" y="102" fill="#f6f1e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500">React · Next.js · Tailwind CSS</text>
-    <text x="26" y="124" fill="#f6f1e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500">Flutter · Interactive 3D Web</text>
-
-    <text x="26" y="158" fill="#9a8974" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.5">DEVOPS &amp; PLATFORM</text>
-    <text x="26" y="182" fill="#d6c7b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Docker · Git · Postman · PyPI</text>
-    <text x="26" y="204" fill="#d6c7b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Firebase · Supabase</text>
-  </g>
-
-  <!-- Bottom Full-Width Signal & Community Strip -->
-  <rect x="2" y="242" width="1196" height="60" rx="14" fill="url(#cardBg)" stroke="#f6f1e7" stroke-opacity="0.14" stroke-width="1.2" />
-  <text x="26" y="277" fill="#d4af37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2">FIELD SIGNAL</text>
-  <text x="156" y="277" fill="#e5d9c6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Walrus Haulout 2025 (2nd, Privacy)  ·  Sui Foundation Grant  ·  ETHGlobal &amp; Starknet Hacker House  ·  10+ Hackathons  ·  Hacker House Goa (Org)  ·  HackVerse 3.0</text>
 </svg>
