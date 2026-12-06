@@ -1,24 +1,58 @@
-<h1 align="center">Hi 👋, I'm Santhoshkumar</h1>
-<h3 align="center">A Fullstack Web3 Developer</h3>
+<div align="center">
+  <a href="https://github.com/santhoshkumar0918">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="Santhosh Kumar K — Systems, AI & Web3 Builder" src="./assets/banner-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
- # 💫 About Me:
-<br>    🌱 I’m currently Diving deep into Smartcontracts (Defi protocols) ,Rust</br>
-   📫 Reach me at santhoshkumarkbsv09@gmail.com<br>
+<p align="center">
+  <a href="mailto:santhoshkumarkbsv09@gmail.com"><strong>Email</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/santhosh-kumar-k-a727ba2a7"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/Santhosh0918_"><strong>X (@Santhosh0918_)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/santhoshkumar0918/santhoshkumar0918/issues/new?title=Trail+Mark:+Hello+from+the+Summit&body=Leave+a+one-line+note+below+to+sign+the+Summit+Log:"><strong>✦ Leave a Trail Mark</strong></a>
+</p>
 
+<br />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/santhosh-kumar) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/santhosh0918) 
+I build **intelligent products, developer tools, privacy-preserving systems, and scalable backend architectures**—working across full-stack engineering, AI, and Web3 infrastructure.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=santhoshkumar0918&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+Currently studying **B.Tech CSE (AI & Machine Learning)** at SRM Institute of Science and Technology (`8.12 CGPA`), after shipping production full-stack components and API workflows as a **Full Stack Developer Intern at Interainai** (`Jul – Sep 2025`).
 
+### Craft & Technical Stack
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=santhoshkumar0918&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `Rust` · `Solidity` · `Cairo` |
+| **Web3 & Privacy** | `Foundry` · `Hardhat` · `Ethers.js` · `ink!` · `EVM` · `x402` · `zkLogin` · `Passkeys` · `Enoki` |
+| **Backend & Systems** | `Node.js` · `Express.js` · `axum` · `Razorpay API` · `PostgreSQL` · `MongoDB` · `Redis` |
+| **Frontend & Mobile** | `React` · `Next.js` · `Tailwind CSS` · `Flutter` |
+| **Tools & DevOps** | `Docker` · `Git` · `Postman` · `Firebase` · `Supabase` · `PyPI` |
 
----
-[![](https://visitcount.itsvg.in/api?id=santhoshkumar0918&icon=0&color=0)](https://visitcount.itsvg.in)
+### Field Notes & Signal
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **2nd Place, Data Security & Privacy Track** — *Walrus Haulout Hackathon 2025* (Walrus Foundation & Sui Foundation) & **Sui Foundation Grant Recipient**.
+- **Global & National Hackathons** — Competed in *ETHGlobal*, *Starknet Hacker House*, and 10+ national-level hackathons.
+- **Builder Community** — Organizer at *Hacker House Goa (2024)* · Volunteer at *HackVerse 3.0 (2024)*.
+
+<details>
+<summary><strong>▸ Recent Summit Visitors (Trail Log)</strong></summary>
+
+<br />
+
+<!-- TRAIL-LOG-START -->
+- `@santhoshkumar0918` — *Trailhead established. Welcome to the Frontier.*
+<!-- TRAIL-LOG-END -->
+
+</details>
+
+<br />
+
+<p align="center">
+  <sub>Explore the pinned repositories below — or write to <a href="mailto:santhoshkumarkbsv09@gmail.com">santhoshkumarkbsv09@gmail.com</a> for founding-engineer roles, protocol collaborations, and sharp technical conversations.</sub>
+</p>
